@@ -1,5 +1,5 @@
 # About me
 
-A data scientist, engineer and analyst
+A solutions & data architect; a data scientist, engineer and analyst.
 
 
